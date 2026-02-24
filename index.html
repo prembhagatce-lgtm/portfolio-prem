@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Prem | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Prem S. Bhaghat</h1>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section id="about" class="card">
+    <h2>About Me</h2>
+    <p>
+        Hello! I am Prem, a passionate student interested in web development and programming.
+        I enjoy creating modern websites and learning new technologies.
+    </p>
+</section>
+
+<section id="skills" class="card">
+    <h2>Skills</h2>
+    <ul>
+        <li>HTML & CSS</li>
+        <li>JavaScript Basics</li>
+        <li>Java Programming</li>
+        <li>Problem Solving</li>
+    </ul>
+</section>
+
+<section id="projects" class="card">
+    <h2>Projects</h2>
+
+    <div class="project">
+        <h3>Student Management System</h3>
+        <p>A Java based project to store and manage student information.</p>
+    </div>
+
+    <div class="project">
+        <h3>Personal Portfolio Website</h3>
+        <p>A responsive website to showcase my skills and projects.</p>
+    </div>
+
+</section>
+
+<section id="contact" class="card">
+    <h2>Contact / Feedback</h2>
+
+    <form id="feedbackForm">
+        <input type="text" id="name" placeholder="Your Name">
+        <input type="email" id="email" placeholder="Your Email">
+        <textarea id="message" placeholder="Your Feedback"></textarea>
+        <button type="submit">Submit</button>
+    </form>
+
+    <p id="successMsg"></p>
+
+    <div id="feedbackList">
+        <h3>Submitted Feedback</h3>
+        <ul id="list"></ul>
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 Prem Bhaghat | All Rights Reserved</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
