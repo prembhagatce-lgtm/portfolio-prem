@@ -9,5 +9,5 @@ Contact / Feedback
 Name :   Prem Bhagat
 Email : bhagatprem576@gmail.com
 
-Link:https: //github.com/prembhagatce-lgtm/portfolio-prem/edit/main/README.md
+Link:https: https://github.com/prembhagatce-lgtm/portfolio-prem/edit/main/README.md
 Live link: https://prembhagatce-lgtm.github.io/portfolio-prem/
